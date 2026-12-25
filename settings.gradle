@@ -15,3 +15,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "private-vault"
 include ":app"
+project(":app").projectDir = file("private-vault-v3/app")
