@@ -1,0 +1,31 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.privatevault.app"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.privatevault.app"
+        minSdk 30
+        targetSdk 36
+        versionCode 3
+        versionName "1.2"
+    }
+
+    // Clave fija SOLO para pruebas, para instalar actualizaciones encima. No publicar con ella.
+    signingConfigs {
+        debug {
+            storeFile file("pruebas.keystore")
+            storePassword "android"
+            keyAlias "pruebas"
+            keyPassword "android"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

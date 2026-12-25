@@ -1,0 +1,4 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bg_calc_dark" />
+    <foreground android:drawable="@drawable/fg_calc_dark" />
+</adaptive-icon>

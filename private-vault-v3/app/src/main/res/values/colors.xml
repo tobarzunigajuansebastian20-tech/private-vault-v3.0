@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg_util">#5F6673</color>
+    <color name="bg_calc">#F1F2F6</color>
+    <color name="bg_calc_dark">#1B1C22</color>
+    <color name="bg_notes">#FFF3C4</color>
+    <color name="bg_notes_dark">#14332B</color>
+</resources>
